@@ -1,7 +1,0 @@
-superstore:
-  target: dev
-  outputs:
-    dev:
-      type: duckdb
-      path: /workspace/data/transformed/superstore.duckdb
-      schema: analytics
